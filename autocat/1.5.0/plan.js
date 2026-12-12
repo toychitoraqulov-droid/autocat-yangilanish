@@ -39,24 +39,25 @@ function plan(cams, rs, re, o) {
       const ue = usableEnd(c, t, Math.min(ce, t + len, re));
       if (ue - t >= need - 1e-3) pick = { i, e: ue };
     }
-    // 2) hech qaysi kamera minL toza bermasa — eng uzun toza bo'lagi bor kamera (qisqa bo'lsa ham)
+    // 2) hech qaysi kamera minL toza bermasa — eng uzun toza bo'lagi bor kamera, lekin kamida minL ning yarmi
+    //    (va 2 s dan kam emas): "lip-lip" etgan juda qisqa kadrlar bo'lmasin
     if (!pick) {
-      let best = null;
-      cams.forEach((c, i) => {
-        const ce = coverEnd(c, t); if (ce < 0) return;
+      const floor = Math.max(2, minL * 0.5);
+      for (let k = 0; k < K && !pick; k++) {
+        const i = (next + k) % K, c = cams[i], ce = coverEnd(c, t); if (ce < 0) continue;
         const ue = usableEnd(c, t, Math.min(ce, t + len, re));
-        if (ue - t >= 0.5 && (!best || ue > best.e)) best = { i, e: ue };
-      });
-      if (best) { pick = best; shortUsed++; }
+        if (ue - t >= Math.min(floor, ce - t, re - t) - 1e-3) pick = { i, e: ue };
+      }
+      if (pick) shortUsed++;
     }
-    // 3) hamma kamera yomon — yomon kadri eng kam bo'lgani (faqat shunday joyda)
+    // 3) hamma kamera yomon — navbat saqlanadi, kadr to'liq uzunlikda; yomon kadri ancha kam kamera afzal
     if (!pick) {
       let best = null;
-      cams.forEach((c, i) => {
-        const ce = coverEnd(c, t); if (ce < 0) return;
-        const e = Math.min(ce, t + len, re), b = badShare(c, t, e);
-        if (!best || b < best.b) best = { i, e, b };
-      });
+      for (let k = 0; k < K; k++) {
+        const i = (next + k) % K, c = cams[i], ce = coverEnd(c, t); if (ce < 0) continue;
+        const e = Math.min(ce, t + Math.max(len, minL), re), b = badShare(c, t, e);
+        if (!best || b < best.b - 0.15) best = { i, e, b };
+      }
       if (best) { pick = best; pick.bad = 1; badUsed++; }
     }
     if (!pick) { const nx = nextStart(cams, t); if (nx < 0 || nx >= re) break; t = nx; continue; }
