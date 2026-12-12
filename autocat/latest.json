@@ -1,0 +1,62 @@
+{
+    "version":  "1.5.0",
+    "notes":  "Birinchi versiya: navbat bilan kesish, to\u0027liq tahlil, yangilash va hisobot",
+    "date":  "2026-12-12",
+    "files":  [
+                  {
+                      "path":  "analyze-range.js",
+                      "sha256":  "bf71b86acdaefd3637a2c95cde1c8a1bf2b90f74d13209d96528fb048d6c0fff",
+                      "url":  "https://raw.githubusercontent.com/toychitoraqulov-droid/autocat-yangilanish/main/autocat/1.5.0/analyze-range.js"
+                  },
+                  {
+                      "path":  "hisobot.js",
+                      "sha256":  "c19bc147c495dcd3c02361ce35b6d4da72f31934798958b51e90cca599354f72",
+                      "url":  "https://raw.githubusercontent.com/toychitoraqulov-droid/autocat-yangilanish/main/autocat/1.5.0/hisobot.js"
+                  },
+                  {
+                      "path":  "host.jsx",
+                      "sha256":  "b7e870f78b9e0357bb9cb72960184f289b57a6ccc023d986d50e5955ed3dcafd",
+                      "url":  "https://raw.githubusercontent.com/toychitoraqulov-droid/autocat-yangilanish/main/autocat/1.5.0/host.jsx"
+                  },
+                  {
+                      "path":  "index.html",
+                      "sha256":  "fc48c9d23e720f8a05284880be146062c4c9c2aaa4108f9efc7d3a076703b3b5",
+                      "url":  "https://raw.githubusercontent.com/toychitoraqulov-droid/autocat-yangilanish/main/autocat/1.5.0/index.html"
+                  },
+                  {
+                      "path":  "logo.png",
+                      "sha256":  "5da7445727237228b938242bfd12a989d128f41a6df4dd1063985f36dfaee7fe",
+                      "url":  "https://raw.githubusercontent.com/toychitoraqulov-droid/autocat-yangilanish/main/autocat/1.5.0/logo.png"
+                  },
+                  {
+                      "path":  "main.js",
+                      "sha256":  "e9dbfe6d8e6acf51e10a1bc28bc026016ff3d263a485993975a27b21bf184647",
+                      "url":  "https://raw.githubusercontent.com/toychitoraqulov-droid/autocat-yangilanish/main/autocat/1.5.0/main.js"
+                  },
+                  {
+                      "path":  "plan.js",
+                      "sha256":  "7932ad85cf0ae65ef48924e1feef4f55d84ce62b9aad54616a9c0b831a77a8dd",
+                      "url":  "https://raw.githubusercontent.com/toychitoraqulov-droid/autocat-yangilanish/main/autocat/1.5.0/plan.js"
+                  },
+                  {
+                      "path":  "yangilash.js",
+                      "sha256":  "5c96ec1e5c1ccb0c4c664742fe69b64eab25275934388b678e986e8bba2d6c62",
+                      "url":  "https://raw.githubusercontent.com/toychitoraqulov-droid/autocat-yangilanish/main/autocat/1.5.0/yangilash.js"
+                  },
+                  {
+                      "path":  "engine/ffmpeg.js",
+                      "sha256":  "13b01797f12a2cb36adc63011114c71d6ff5dfbeb6d1f68e1b97b1fdab6fab9b",
+                      "url":  "https://raw.githubusercontent.com/toychitoraqulov-droid/autocat-yangilanish/main/autocat/1.5.0/engine/ffmpeg.js"
+                  },
+                  {
+                      "path":  "engine/vendor/facefinder",
+                      "sha256":  "d8014993e7298c7b1865d1f8b855d6dbf4ec5c808bf879e2091ab6837abf90cd",
+                      "url":  "https://raw.githubusercontent.com/toychitoraqulov-droid/autocat-yangilanish/main/autocat/1.5.0/engine/vendor/facefinder"
+                  },
+                  {
+                      "path":  "engine/vendor/pico.js",
+                      "sha256":  "2353fc81e61a5280069aa91f22c8297f357793933a22443502c727b9dfd261de",
+                      "url":  "https://raw.githubusercontent.com/toychitoraqulov-droid/autocat-yangilanish/main/autocat/1.5.0/engine/vendor/pico.js"
+                  }
+              ]
+}
