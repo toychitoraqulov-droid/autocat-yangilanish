@@ -35,12 +35,12 @@
                   },
                   {
                       "path":  "plan.js",
-                      "sha256":  "7932ad85cf0ae65ef48924e1feef4f55d84ce62b9aad54616a9c0b831a77a8dd",
+                      "sha256":  "d6bc25d3f5b82f0c243c4c2d99918b7eabc72881e51103e25b15d7503343a368",
                       "url":  "https://raw.githubusercontent.com/toychitoraqulov-droid/autocat-yangilanish/main/autocat/1.5.0/plan.js"
                   },
                   {
                       "path":  "yangilash.js",
-                      "sha256":  "5c96ec1e5c1ccb0c4c664742fe69b64eab25275934388b678e986e8bba2d6c62",
+                      "sha256":  "ac9c4a177331fae196c52d46bfadb3be5f6fa2fc9d84b045c404839e9b0ad825",
                       "url":  "https://raw.githubusercontent.com/toychitoraqulov-droid/autocat-yangilanish/main/autocat/1.5.0/yangilash.js"
                   },
                   {
