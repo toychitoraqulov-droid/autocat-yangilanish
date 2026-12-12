@@ -1,0 +1,130 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>DUSALOV PRO AUTO CAT</title><style>
+@font-face{font-family:"Inter";font-weight:400;src:url(fonts/Inter-Regular.otf)}
+@font-face{font-family:"Inter";font-weight:500;src:url(fonts/Inter-Medium.otf)}
+@font-face{font-family:"Inter";font-weight:600;src:url(fonts/Inter-SemiBold.otf)}
+@font-face{font-family:"Inter";font-weight:700;src:url(fonts/Inter-Bold.otf)}
+
+@font-face{font-family:Inter;font-weight:400;src:url(fonts/Inter-Regular.otf)}
+@font-face{font-family:Inter;font-weight:500;src:url(fonts/Inter-Medium.otf)}
+@font-face{font-family:Inter;font-weight:600;src:url(fonts/Inter-SemiBold.otf)}
+@font-face{font-family:Inter;font-weight:700;src:url(fonts/Inter-Bold.otf)}
+*{box-sizing:border-box}html{background:#07080d;height:100%;overflow-y:auto;overflow-x:hidden}
+body{margin:0;padding:14px;font:13px/1.35 "SF Pro Text",-apple-system,Inter,"Segoe UI",sans-serif;color:#f4f6fb;letter-spacing:-.01em;position:relative;min-height:100vh;
+background:#0a0b12}
+.orb{position:absolute;border-radius:50%;filter:blur(38px);opacity:.75;pointer-events:none}
+.o1{width:210px;height:210px;left:-60px;top:20px;background:radial-gradient(circle,#3b82f6,transparent 70%)}
+.o2{width:230px;height:230px;right:-90px;top:300px;background:radial-gradient(circle,#a855f7,transparent 70%)}
+.o3{width:200px;height:200px;left:-40px;top:620px;background:radial-gradient(circle,#ec4899,transparent 70%);opacity:.5}
+.o4{width:160px;height:160px;right:-30px;top:-20px;background:radial-gradient(circle,#22d3ee,transparent 70%);opacity:.5}
+.glass{position:relative;margin-bottom:11px;padding:13px;border-radius:22px;
+background:linear-gradient(145deg,rgba(255,255,255,.16),rgba(255,255,255,.05) 50%,rgba(255,255,255,.09));
+border:1px solid rgba(255,255,255,.18);box-shadow:0 12px 30px rgba(0,0,0,.4),inset 0 1.5px 0 rgba(255,255,255,.5),inset 0 -1px 0 rgba(255,255,255,.08),inset 1px 0 0 rgba(255,255,255,.18);backdrop-filter:blur(24px) saturate(160%)}
+.glass::before{content:"";position:absolute;inset:0;border-radius:22px;background:linear-gradient(180deg,rgba(255,255,255,.14),transparent 38%);pointer-events:none}
+.glass>*{position:relative}
+.head{display:flex;align-items:center;gap:12px}.head img{height:38px}.ver{margin-left:auto;font-size:11px;font-weight:600;padding:4px 10px;border-radius:12px;background:rgba(255,255,255,.12);box-shadow:inset 0 1px 0 rgba(255,255,255,.3);color:#cfe0ff}
+.ttl{font-size:11px;letter-spacing:1.6px;color:#aeb9d0;font-weight:600;text-transform:uppercase}
+.seq{display:flex;align-items:center;gap:8px;font-size:12px;color:#d7def0}.dot{width:8px;height:8px;border-radius:50%;background:#34d399;box-shadow:0 0 8px #34d399}
+.lab{font-size:11px;color:#aeb9d0;font-weight:600;letter-spacing:.4px;margin-bottom:8px;text-transform:uppercase}
+.trk{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:14px;background:rgba(255,255,255,.07);margin-bottom:6px;box-shadow:inset 0 1px 0 rgba(255,255,255,.14)}
+.trk b{font-weight:600;font-size:13px}.trk i{font-style:normal;font-size:11px;color:#9fb0cf;margin-left:auto;margin-right:6px}
+.tg{flex:none;width:40px;height:24px;border-radius:14px;background:rgba(120,120,128,.45);position:relative;box-shadow:inset 0 1px 3px rgba(0,0,0,.4)}
+.tg::after{content:"";position:absolute;left:2px;top:2px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.4)}
+.tg.on{background:linear-gradient(180deg,#4aa3ff,#2f7cff)}.tg.on::after{left:18px}
+.badge{font-size:10px;font-weight:700;padding:2px 7px;border-radius:8px;background:rgba(255,214,10,.2);color:#ffe27a}
+.seg{display:flex;padding:3px;border-radius:13px;background:rgba(0,0,0,.3);box-shadow:inset 0 1px 3px rgba(0,0,0,.5);gap:2px}
+.seg div{flex:1;text-align:center;padding:7px 0;font-weight:600;font-size:12px;color:#9fb0cf;border-radius:10px}
+.seg .on{color:#fff;background:linear-gradient(145deg,rgba(255,255,255,.3),rgba(255,255,255,.1));box-shadow:0 2px 8px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.5)}
+.rng{display:flex;gap:10px}.rng .bx{flex:1;padding:9px 11px;border-radius:14px;background:rgba(255,255,255,.07);box-shadow:inset 0 1px 0 rgba(255,255,255,.14)}
+.bx span{display:block;font-size:10.5px;color:#9fb0cf}.bx b{font-size:20px;font-weight:700}.bx u{text-decoration:none;font-size:12px;color:#9fb0cf;margin-left:3px}
+.row2{display:flex;align-items:center;gap:10px;padding:10px 2px;border-top:1px solid rgba(255,255,255,.08)}
+.row2:first-of-type{border-top:0}.row2 div{flex:1}.row2 em{display:block;font-style:normal;font-size:11px;color:#97a6c4;margin-top:1px}.row2 b{font-weight:600}
+.sel{padding:8px 12px;border-radius:12px;background:rgba(255,255,255,.1);font-weight:600;font-size:12px;box-shadow:inset 0 1px 0 rgba(255,255,255,.3)}
+.btns{display:flex;gap:9px}.btn{flex:1;text-align:center;padding:13px 0;border-radius:18px;font-weight:700;font-size:14px;box-shadow:inset 0 1.5px 0 rgba(255,255,255,.5),0 6px 16px rgba(0,0,0,.35)}
+.go{flex:2.2;background:linear-gradient(180deg,#5cb0ff,#2c74ff);color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.3)}
+.pa{background:rgba(255,255,255,.12);color:#ffe27a}.st{background:rgba(255,69,58,.22);color:#ffb4ae}
+.stats{display:flex;gap:8px;margin-bottom:10px}.stats div{flex:1;text-align:center;padding:9px 0;border-radius:14px;background:rgba(255,255,255,.07);box-shadow:inset 0 1px 0 rgba(255,255,255,.14)}
+.stats b{display:block;font-size:17px;font-weight:700}.stats span{font-size:10.5px;color:#9fb0cf}
+.bar{height:9px;border-radius:6px;background:rgba(0,0,0,.35);box-shadow:inset 0 1px 3px rgba(0,0,0,.5);overflow:hidden}.bar i{display:block;height:100%;width:46%;border-radius:6px;background:linear-gradient(90deg,#4aa3ff,#a78bfa);box-shadow:0 0 10px rgba(96,165,250,.7)}
+.msg{font-size:11.5px;color:#a9c8ff;margin-top:9px}
+.hd{text-align:center;padding:16px 13px 14px}.hd img{height:52px;display:block;margin:0 auto 10px;filter:drop-shadow(0 2px 10px rgba(255,255,255,.18))}
+.sub{font-size:12px;letter-spacing:2px;font-weight:700;color:#e6eeff;text-transform:uppercase}.hd .ver{display:inline-block;margin:8px 0 0;font-size:11px}
+.stp{display:flex;align-items:center;gap:11px;padding:7px 2px;font-size:13px}.stp span{flex:none;width:24px;height:24px;border-radius:50%;text-align:center;line-height:24px;font-weight:700;font-size:12px;background:linear-gradient(180deg,#5cb0ff,#2c74ff);box-shadow:inset 0 1px 0 rgba(255,255,255,.5)}
+.cnt{display:flex;gap:8px;margin-top:10px}.cnt div{flex:1;text-align:center;padding:9px 0;border-radius:14px;background:rgba(255,255,255,.07);box-shadow:inset 0 1px 0 rgba(255,255,255,.14)}.cnt b{display:block;font-size:22px}.cnt span{font-size:10.5px;color:#9fb0cf}
+.big{text-align:center;margin-bottom:10px}.big b{font-size:34px;font-weight:700}.big span{display:block;font-size:11px;color:#9fb0cf}.stats{margin:10px 0 0}
+
+.orbs{position:fixed;left:0;top:0;right:0;bottom:0;overflow:hidden;pointer-events:none;z-index:0}.orb{position:absolute}.page{position:relative;z-index:1}.o1{top:10px}.o2{top:42%}.o3{top:78%}.o4{top:-20px}
+#tracks label{display:flex;align-items:center;gap:10px;padding:9px 10px;margin:0 0 6px;border-radius:14px;background:rgba(255,255,255,.07);box-shadow:inset 0 1px 0 rgba(255,255,255,.14);font-weight:600;font-size:13px;color:#f4f6fb;cursor:pointer}
+#tracks label .fn{display:none}
+#tracks input{order:3;margin-left:auto}
+input[type=checkbox]{-webkit-appearance:none;appearance:none;flex:none;width:40px;height:24px;border-radius:14px;background:rgba(120,120,128,.45);position:relative;margin:0;cursor:pointer;transition:.2s;box-shadow:inset 0 1px 3px rgba(0,0,0,.4)}
+input[type=checkbox]::after{content:"";position:absolute;left:2px;top:2px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.4);transition:.2s}
+input[type=checkbox]:checked{background:linear-gradient(180deg,#4aa3ff,#2f7cff)}input[type=checkbox]:checked::after{transform:translateX(16px)}
+select,input[type=number]{font:inherit;color:#f4f6fb;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:8px 10px;box-shadow:inset 0 1px 0 rgba(255,255,255,.3);width:100%}
+select option{background:#151826}
+input[type=number]{font-size:20px;font-weight:700;padding:4px 8px;background:transparent;border:0;box-shadow:none;width:60px}
+.bx{display:flex;align-items:center;gap:6px}.bx span{display:block;flex:1}
+button{font:inherit;color:#f4f6fb;border:0;cursor:pointer}
+.btn{border:0}button.btn:disabled{opacity:.38;cursor:default}
+.btn svg{vertical-align:-2px;margin-right:5px}
+.go{color:#fff}.fn{color:#9fb0cf;font-size:11px}
+#reload{width:100%;margin-top:4px;padding:9px;border-radius:12px;background:rgba(255,255,255,.08);box-shadow:inset 0 1px 0 rgba(255,255,255,.25);font-size:12px}
+#status{font-size:11.5px;color:#a9c8ff;margin-top:9px;white-space:pre-wrap;user-select:text;line-height:1.5}#status.err{color:#ff9a9a}
+#gpu{font-size:11px;color:#8ee6ac;margin-top:8px;text-align:center}
+.bar{display:none}.pbar{height:9px;border-radius:6px;background:rgba(0,0,0,.35);box-shadow:inset 0 1px 3px rgba(0,0,0,.5);overflow:hidden}.pbar i{display:block;height:100%;width:0;border-radius:6px;background:linear-gradient(90deg,#4aa3ff,#a78bfa);box-shadow:0 0 10px rgba(96,165,250,.7);transition:width .4s}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-thumb{background:rgba(255,255,255,.22);border-radius:3px}
+body{user-select:none}
+.dock{position:sticky;bottom:6px;margin-bottom:6px;z-index:5;background:linear-gradient(145deg,rgba(40,48,80,.92),rgba(18,20,34,.94));backdrop-filter:blur(30px)}
+.dprog{display:flex;align-items:center;gap:10px;margin:10px 0 8px}.dprog b{font-size:22px;min-width:58px}.dprog .pbar{flex:1}
+.dock .stats{margin:0}.dock .stats div{padding:6px 0}.dock .stats b{font-size:15px}
+#status{margin-top:7px}#status:empty{display:none}#gpu:empty{display:none}
+body{padding:10px}.glass{padding:10px 12px;margin-bottom:8px;border-radius:18px}
+.hd{padding:10px 12px}.hd img{height:40px;margin-bottom:6px}.sub{font-size:11px}.hd .ver{margin-top:5px;padding:3px 9px}
+.lab{margin-bottom:6px;font-size:10.5px}
+.stp{padding:3px 2px;font-size:12.5px}.stp span{width:20px;height:20px;line-height:20px;font-size:11px}
+.cnt{margin-top:7px}.cnt div{padding:5px 0}.cnt b{font-size:18px}
+#tracks label{padding:7px 10px;margin-bottom:4px;font-size:12.5px}
+.row2{padding:6px 2px}.rng .bx{padding:6px 10px}
+.btn{padding:11px 0}
+.vrow{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:6px}.vrow .ver{margin-top:0}
+.cbs{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:center}
+.cb{display:inline-flex;align-items:center;height:30px;border-radius:15px;background:rgba(255,255,255,.09);box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 0 0 1px rgba(255,255,255,.1);color:var(--c);cursor:pointer;overflow:hidden;transition:background .2s}
+.cb i{display:flex;width:30px;height:30px;align-items:center;justify-content:center;flex:none}
+.cb b{max-width:0;opacity:0;white-space:nowrap;font-size:11.5px;font-weight:600;color:#fff;transition:max-width .35s ease,opacity .25s,padding .35s;padding:0}
+.cb.open{background:rgba(255,255,255,.16)}.cb.open b{max-width:170px;opacity:1;padding:0 12px 0 0}
+.cb:hover{background:rgba(255,255,255,.16)}
+#report,#verChk{width:auto;white-space:nowrap;padding:8px 14px;border-radius:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);box-shadow:inset 0 1px 0 rgba(255,255,255,.3);font-size:12px;font-weight:600;color:#f4f6fb}#report:hover,#verChk:hover{background:rgba(255,255,255,.18)}#upd{border:1px solid rgba(120,220,140,.55)}</style></head><body>
+<div class="orbs"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="orb o4"></div></div><div class="page">
+<div class="glass hd"><img src="logo.png"><div class="sub">AUTO CAT &nbsp;·&nbsp; Avtomatik kesish</div><div class="vrow"><div class="ver">versiya 1.3</div><div class="cbs"><span class="cb" data-url="https://t.me/tdusalov" data-t="@tdusalov" style="--c:#4aa3ff" title="Kanal"><i><svg viewBox="0 0 24 24" width="17" height="17"><path d="M21 4 3 11l5 2 2 6 3-4 5 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></i><b>@tdusalov</b></span><span class="cb" data-url="https://t.me/dusalovpro_instal" data-t="@dusalovpro_instal" style="--c:#8b8bff" title="Plaginlar"><i><svg viewBox="0 0 24 24" width="17" height="17"><path d="M4 10v4h3l5 4V6L7 10z M16 9c1.5 1.5 1.5 4.5 0 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg></i><b>@dusalovpro_instal</b></span><span class="cb" data-url="https://t.me/tproduction" data-t="@tproduction" style="--c:#3cc2aa" title="Shaxsiy"><i><svg viewBox="0 0 24 24" width="17" height="17"><circle cx="12" cy="9" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 20c1-4 4-5.5 7-5.5s6 1.5 7 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></i><b>@tproduction</b></span><span class="cb" data-url="https://www.instagram.com/tuychi_dusalov/" data-t="@tuychi_dusalov" style="--c:#ee5a9a" title="Instagram"><i><svg viewBox="0 0 24 24" width="17" height="17"><rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="7" r="1.1" fill="currentColor"/></svg></i><b>@tuychi_dusalov</b></span><span class="cb" data-url="tel" data-t="+998 94 265 02 25" style="--c:#3cc878" title="Telefon"><i><svg viewBox="0 0 24 24" width="17" height="17"><path d="M6 3h3l2 5-2 1.5a11 11 0 0 0 5.5 5.5L16 13l5 2v3a2 2 0 0 1-2 2C10 20 4 14 4 5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></i><b>+998 94 265 02 25</b></span></div></div></div>
+<div class="glass" id="upd" style="display:none;border:1px solid rgba(120,220,140,.55)"><div class="lab">Yangilanish</div><div id="updTxt" style="font-size:12px;line-height:1.45;margin:2px 0 8px"></div><button class="btn go" id="updBtn" style="width:100%;justify-content:center"><span>Yangilash</span></button></div>
+<div class="glass how"><div class="lab">Qanday ishlatiladi</div>
+<div class="stp"><span>1</span><div>Timeline'da kameralarni <b>belgilang</b></div></div>
+<div class="stp"><span>2</span><div><b>Kesish oralig'ini</b> belgilang (masalan 5–8 s)</div></div>
+<div class="stp"><span>3</span><div><b>Boshlash</b> ni bosing</div></div></div>
+<div class="glass"><div class="lab">Sizning loyihangiz</div>
+<div class="seq"><span class="dot"></span><span><b>Sequence:</b> <span id="seq">…</span></span></div>
+<div class="cnt"><div><b id="nCam">0</b><span>kamera</span></div><div><b id="nClip">0</b><span id="nClipL">klip</span></div></div></div>
+<div class="glass"><div class="lab">Kamera treklari</div>
+<div id="tracks"></div>
+<button id="reload">↻ Yangilash</button>
+<div class="row2" style="margin-top:6px"><div><b>Birinchi kamera</b><em>kameralar shundan boshlab navbat bilan kesiladi</em></div><select id="main" style="width:auto"><option value="-1">—</option></select></div></div>
+<div class="glass"><div class="lab">Sozlamalar</div>
+<div class="rng"><div class="bx"><span>kesish: dan</span><input id="min" type="number" value="5" min="1" max="60"><u>s</u></div><div class="bx"><span>gacha</span><input id="max" type="number" value="8" min="2" max="90"><u>s</u></div></div>
+<div class="row2"><div><b>Kadr tahlili</b><em>Qo'yilmaydi: yerga, shiftga, to'yxona tepasiga qarab ketgan; qaltiragan, qimirlagan, yurib ketayotgan; oldiga odam kelib to'sgan; qiyshiq va qorong'i kadrlar</em></div><input type="checkbox" id="an" checked></div>
+<div class="row2"><div><b>Tahlil turi</b><em>To'liq — video boshidan oxirigacha ko'riladi (aniq). Tezkor — har 6 s dan 2 s (3 barobar tez, lekin harakat o'tib ketishi mumkin)</em></div><select id="amode" style="width:auto"><option value="toliq" selected>To'liq</option><option value="tez">Tezkor</option></select></div>
+<div class="row2"><div><b>Sezgirlik</b><em>Qattiq — ozgina qaltirash ham qo'yilmaydi. Yumshoq — faqat kuchli silkinish olib tashlanadi</em></div><select id="sens" style="width:auto"><option value="low">Yumshoq</option><option value="normal" selected>O'rtacha</option><option value="high">Qattiq</option></select></div>
+<div class="row2"><div><b>Faqat belgilangan kliplar</b><em>qolganiga tegilmaydi</em></div><input type="checkbox" id="sel" checked></div>
+<div class="row2"><div><b>Variant raqami</b><em>natija yoqmasa o'zgartiring</em></div><input id="seed" type="number" value="1" min="1" style="width:56px;font-size:16px;background:rgba(255,255,255,.1);border-radius:10px;text-align:center"></div></div>
+<div class="glass"><div class="lab">Yordam</div>
+<div class="row2"><div><b>Natija yoqmadimi?</b><em>Hisobot fayli Ish stoliga yoziladi. Uni Telegram'da @tproduction ga yuboring — tuzatib, yangilanish chiqaramiz</em></div><button id="report">Hisobot</button></div>
+<div class="row2"><div><b>Yangilanish</b><em>yangi versiya bormi, tekshirish</em></div><button id="verChk">Tekshirish</button></div></div>
+<div class="dock glass"><div class="btns"><button class="btn go" id="go"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.6v14.8a1 1 0 0 0 1.5.86l12-7.4a1 1 0 0 0 0-1.72l-12-7.4A1 1 0 0 0 7 4.6z"/></svg><span>Boshlash</span></button><button class="btn pa" id="pause" disabled><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><rect x="5" y="4" width="5" height="16" rx="1.5"/><rect x="14" y="4" width="5" height="16" rx="1.5"/></svg>Pauza</button><button class="btn st" id="stop" disabled><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><rect x="5" y="5" width="14" height="14" rx="2.5"/></svg>Stop</button></div>
+<div class="dprog"><b id="sPct">0%</b><div class="pbar"><i id="pfill"></i></div></div>
+<div class="stats"><div><b id="sEl">0:00</b><span>o'tdi</span></div><div><b id="sLeft">—</b><span>qoldi</span></div><div><b id="sTot">—</b><span>jami</span></div></div>
+<div id="status"></div><div id="gpu"></div><span id="sSp" style="display:none"></span><div class="bar" id="bar"><i id="fill"></i></div></div>
+</div>
+<div style="display:none"><div id="coreShow"></div></div>
+<script src="main.js"></script><script>document.querySelector(".ver").ondblclick=function(){location.reload()}</script><script>(function(){function go(u){try{if(window.cep&&window.cep.util&&window.cep.util.openURLInDefaultBrowser){window.cep.util.openURLInDefaultBrowser(u);return}}catch(e){}try{window.open(u)}catch(e){}}
+var all=document.querySelectorAll(".cb");[].forEach.call(all,function(b){b.onclick=function(){var u=b.getAttribute("data-url");
+if(!b.classList.contains("open")){[].forEach.call(all,function(x){x.classList.remove("open")});b.classList.add("open");return}
+if(u==="tel"){var t=b.getAttribute("data-t");try{navigator.clipboard.writeText(t.replace(/\s/g,""));b.querySelector("b").textContent="Nusxalandi \u2713"}catch(e){}setTimeout(function(){b.querySelector("b").textContent=t},1500);return}
+go(u)}});document.addEventListener("click",function(e){if(!e.target.closest||!e.target.closest(".cb"))[].forEach.call(all,function(x){x.classList.remove("open")})})})()</script></body></html>
