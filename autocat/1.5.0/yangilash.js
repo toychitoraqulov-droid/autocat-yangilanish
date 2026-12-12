@@ -23,7 +23,9 @@ function get(url, hops) {
   hops = hops || 0;
   return new Promise((resolve, reject) => {
     const lib = url.indexOf('https:') === 0 ? https : http;
-    const req = lib.get(url, { headers: { 'User-Agent': 'AutoCat-Updater', 'Cache-Control': 'no-cache' } }, res => {
+    // Premiere 2020 (Node 8): get(url, options, cb) yo'q — manzil options ichiga yoziladi
+    const opt = Object.assign(require('url').parse(url), { headers: { 'User-Agent': 'AutoCat-Updater', 'Cache-Control': 'no-cache' } });
+    const req = lib.get(opt, res => {
       if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location && hops < 5) {
         res.resume(); return resolve(get(require('url').resolve(url, res.headers.location), hops + 1));
       }
